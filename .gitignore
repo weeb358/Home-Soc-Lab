@@ -1,0 +1,24 @@
+# Elasticsearch data
+elasticsearch/data/
+
+# Log files
+logs/
+suricata/logs/
+
+# System files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker volumes
+volumes/
+
+# Suricata rules (large files)
+suricata/rules/*.rules
+suricata/rules/*.tar.gz
+!suricata/rules/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
