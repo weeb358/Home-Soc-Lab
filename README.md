@@ -69,19 +69,6 @@ chmod +x setup.sh
 - **Kibana Dashboard**: http://localhost:5601
 - **Elasticsearch API**: http://localhost:9200
 
-## 📊 Screenshots
-
-### SOC Overview Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### SSH Brute Force Detection
-![SSH Alerts](screenshots/ssh-alerts.png)
-
-### Network Intrusion Alerts
-![Suricata](screenshots/suricata.png)
-
-### Attack Timeline
-![Timeline](screenshots/timeline.png)
 
 ## 🔧 Usage
 
@@ -180,29 +167,11 @@ This project demonstrates competency in:
 - **Incident Response**: Alert triage and investigation workflows
 - **Threat Hunting**: Using Kibana for proactive threat detection
 
-## 📝 Resume Bullet Points
-
-Use these on your resume after completing this project:
-
-> "Architected comprehensive security monitoring environment utilizing ELK Stack (Elasticsearch, Logstash, Kibana) for centralized log aggregation, real-time threat detection, and incident visualization"
-
-> "Configured data pipeline ingestion from multiple sources (firewall, IDS/IPS, endpoints) enabling correlation analysis and anomaly detection across network infrastructure"
-
-> "Developed custom Kibana dashboards and alerting rules to identify security events, reduce mean time to detection (MTTD), and streamline forensic investigation workflows"
-
-## 🤝 Contributing
-
-Feel free to fork this project, submit PRs, or suggest improvements!
 
 ## ⚠️ Disclaimer
 
 This is for educational purposes only. Only deploy in isolated lab environments.
 
-## 📜 License
-
-MIT License - See LICENSE file
-
----
 
 **⭐ Star this repo if you found it useful!**
 
